@@ -16,7 +16,7 @@ I am currently building a strong foundation in Python programming and problem-so
 ---
 
 ### 🛠️ Tech Stack & Tools
-![Python](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![VS Code](https://shields.io)
+### 🛠️ Tech Stack & Tools
+- **Languages:** Python
+- **Tools & Platforms:** Git, GitHub, VS Code
+-
